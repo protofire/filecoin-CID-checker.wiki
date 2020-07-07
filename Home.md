@@ -1,1 +1,1 @@
-Test Cases v.0.1
+[Test Cases v.0.1](https://github.com/protofire/filecoin-CID-checker/wiki/Test-Cases-v.0.1)
